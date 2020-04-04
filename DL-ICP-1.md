@@ -2,7 +2,8 @@
 Task-1:
 Given the diabetes dataset and we have the outputs which vary with the number of hidden layers.
 Below are the screenshots for the given task and their outputs.
- 
+ https://github.com/RMVarma/csee5990-Python-DL-Programming-icp/blob/master/DL_ICP-1/task1.PNG
+
  
 
 
