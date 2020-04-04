@@ -1,0 +1,1 @@
+![](https://github.com/RMVarma/csee5990-Python-DL-Programming-icp/blob/master/DL_ICP-1/task1.PNG)
